@@ -4,6 +4,10 @@
 
 *A zero-dependency MCP server for spaced-repetition flashcards. Pure Python standard library — SM-2 scheduling, SQLite storage, no SDK, no network, no cost.*
 
+## 分支与合并全景
+
+![分支与合并全景](https://graph.mindnext.cn/graph/mindnext-ai/recall-mcp.svg)
+
 ## 为什么做这个
 
 背单词、记概念，最难的不是记，是**知道今天该复习哪些**。间隔重复算法（SM-2，SuperMemo 提出、Anki 沿用）按你的遗忘曲线排复习节奏。这个项目把这套算法包成 MCP 工具，agent 就能：
