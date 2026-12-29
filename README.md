@@ -97,3 +97,5 @@ python -m unittest discover -s tests -v
 ## 协议
 
 MIT
+
+本仓库仅供学习研究，未经作者许可不得复制、商用或用于参赛。
